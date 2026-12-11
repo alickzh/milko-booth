@@ -14,7 +14,7 @@ export async function loadAssets() {
       const img = new Image();
       img.onload = () => { assets[n] = img; res(); };
       img.onerror = rej;
-      img.src = `assets/${n}.png`;
+      img.src = `assets/${n}.png?v=202612110952`;
     })),
     document.fonts.load(`700 20px "Courier Prime"`),
     document.fonts.load(`400 20px "Courier Prime"`),

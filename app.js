@@ -1,5 +1,5 @@
-import { DESIGNS, loadAssets, renderStrip, stripInfo } from './strips.js';
-import { filmPhoto } from './film.js';
+import { DESIGNS, loadAssets, renderStrip, stripInfo } from './strips.js?v=202612110952';
+import { filmPhoto } from './film.js?v=202612110952';
 
 const SHOTS = 3, COUNTDOWN = 3, PHOTO_SCALE = 2;  // photos captured at 2x window size
 const $ = id => document.getElementById(id);
